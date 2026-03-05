@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository has been moved to: [repo-changelog](https://github.com/WuChenDi/projects/tree/main/apps/repo-changelog)
+
 # Repository Changelog
 
 Powerful web-based tool for tracking releases and changelogs from your favorite open source repositories. Monitor multiple GitHub projects in one unified dashboard.
